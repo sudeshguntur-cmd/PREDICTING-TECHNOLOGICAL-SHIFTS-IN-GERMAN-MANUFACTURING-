@@ -1,0 +1,32 @@
+# Core data science libraries
+numpy
+pandas
+scipy
+scikit-learn==1.6.1
+statsmodels
+joblib
+
+# Data visualisation
+matplotlib
+seaborn
+plotly
+graphviz
+
+# Backend API
+fastapi
+uvicorn
+pydantic
+
+# Frontend application
+streamlit
+requests
+
+# Jupyter Notebook support
+jupyter
+ipykernel
+ipywidgets
+ipython
+
+# Application testing
+pytest
+httpx
